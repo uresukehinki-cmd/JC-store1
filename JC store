@@ -1,0 +1,2 @@
+cd /workspaces/JC-store1
+python3 store.py
